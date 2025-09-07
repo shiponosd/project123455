@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "estate_title": "লেক ভিউ অ্যাপার্টমেন্ট",
+    "segment_name": "Apartment",
+    "description": "গুলশানে অবস্থিত আধুনিক অ্যাপার্টমেন্ট, লেক ভিউ এবং প্রশস্ত বারান্দা সহ।",
+    "price": "$200,000",
+    "status": "sale",
+    "area": "1800 sqft",
+    "location": "Gulshan, Dhaka",
+    "facilities": ["Living Room", "Kitchen", "Balcony", "Parking"],
+    "image": "https://i.ibb.co.com/Ndy76W2n/3d-rendering-white-wood-living-room-near-bedroom-upstair.jpg"
+  },
+  {
+    "id": 2,
+    "estate_title": "দোতলা বাড়ি",
+    "segment_name": "Single-family Home",
+    "description": "ঢাকার উত্তরায় অবস্থিত সুন্দর দোতলা বাড়ি, প্রশস্ত বাগান এবং গ্যারেজসহ।",
+    "price": "$350,000",
+    "status": "sale",
+    "area": "2500 sqft",
+    "location": "Uttara, Dhaka",
+    "facilities": ["Living Room", "Dining Room", "Kitchen", "Garage"],
+    "image": "https://i.ibb.co.com/1YjPD6mJ/view-3d-graphic-apartment-complex.jpg"
+  },
+  {
+    "id": 3,
+    "estate_title": "স্টুডেন্ট হাউজিং",
+    "segment_name": "Student Housing",
+    "description": "ঢাকা বিশ্ববিদ্যালয়ের কাছেই অবস্থিত আধুনিক ছাত্রাবাস, পড়াশোনার জন্য উপযুক্ত পরিবেশ।",
+    "price": "$150/month",
+    "status": "rent",
+    "area": "600 sqft",
+    "location": "Nilkhet, Dhaka",
+    "facilities": ["Shared Room", "Study Area", "Cafeteria", "Wi-Fi"],
+    "image": "https://i.ibb.co.com/qLsTcWBs/couple-traveling-with-vaccination-passports.jpg"
+  },
+  {
+    "id": 4,
+    "estate_title": "বৃদ্ধাশ্রম কমিউনিটি",
+    "segment_name": "Senior Living Community",
+    "description": "শান্তিপূর্ণ পরিবেশে অবস্থিত বৃদ্ধাশ্রম, যেখানে রয়েছে সব ধরণের আধুনিক সুযোগ-সুবিধা।",
+    "price": "$500/month",
+    "status": "rent",
+    "area": "1200 sqft",
+    "location": "Savar, Dhaka",
+    "facilities": ["Living Room", "Medical Care", "Dining Hall", "Garden"],
+    "image": "https://i.ibb.co.com/xKwFHwfQ/senior-people-watching-televison-together.jpg"
+  },
+  {
+    "id": 5,
+    "estate_title": "টাউনহাউস",
+    "segment_name": "Townhouse",
+    "description": "ঢাকার বনানীতে অবস্থিত আধুনিক টাউনহাউস, পরিবার নিয়ে থাকার জন্য উপযুক্ত।",
+    "price": "$250,000",
+    "status": "sale",
+    "area": "2000 sqft",
+    "location": "Banani, Dhaka",
+    "facilities": ["Living Room", "Kitchen", "Garage", "Terrace"],
+    "image": "https://i.ibb.co.com/Kz2LP72H/modern-residential-building.jpg"
+  },
+  {
+    "id": 6,
+    "estate_title": "ভ্যাকেশন রেন্টাল",
+    "segment_name": "Vacation Rental",
+    "description": "কক্সবাজার সমুদ্র সৈকতের কাছে অবস্থিত ভাড়া বাসা, ছুটি কাটানোর জন্য আদর্শ।",
+    "price": "$100/night",
+    "status": "rent",
+    "area": "1500 sqft",
+    "location": "Cox's Bazar",
+    "facilities": ["Living Room", "Swimming Pool", "Kitchen", "Balcony"],
+    "image": "https://i.ibb.co.com/60H8hqqZ/seascape-blue-beautiful-tourism-golf.jpg"
+  },
+  {
+    "id": 7,
+    "estate_title": "একতলা বাড়ি",
+    "segment_name": "Single-family Home",
+    "description": "ঢাকার ধানমন্ডিতে অবস্থিত সুন্দর একতলা বাড়ি",
+    "price": "$180,000",
+    "status": "sale",
+    "area": "1600 sqft",
+    "location": "Dhanmondi, Dhaka",
+    "facilities": ["Living Room", "Kitchen", "Dining Room", "Garden"],
+    "image": "https://i.ibb.co.com/YBz7yrcM/3d-rendering-modern-dining-room-living-room-with-luxury-decor-1.jpgg"
+  },
+  {
+    "id": 8,
+    "estate_title": "আধুনিক অ্যাপার্টমেন্ট",
+    "segment_name": "Apartment",
+    "description": "মিরপুরে অবস্থিত আধুনিক অ্যাপার্টমেন্ট, শহরের সুবিধাজনক স্থানে।",
+    "price": "$120,000",
+    "status": "sale",
+    "area": "1400 sqft",
+    "location": "Mirpur, Dhaka",
+    "facilities": ["Living Room", "Kitchen", "Parking", "Elevator"],
+    "image": "https://i.ibb.co.com/66zKz7M/modern-apartment-architecture.jpg"
+  },
+  {
+    "id": 4,
+    "estate_title": "বৃদ্ধাশ্রম কমিউনিটি",
+    "segment_name": "Senior Living Community",
+    "description": "শান্তিপূর্ণ পরিবেশে অবস্থিত বৃদ্ধাশ্রম, যেখানে রয়েছে সব ধরণের আধুনিক সুযোগ-সুবিধা। ",
+    "price": "$500/month",
+    "status": "rent",
+    "area": "1200 sqft",
+    "location": "Savar, Dhaka",
+    "facilities": ["Living Room", "Medical Care", "Dining Hall", "Garden"],
+    "image": "https://i.ibb.co.com/xKwFHwfQ/senior-people-watching-televison-together.jpg"
+  }
+  
+]
